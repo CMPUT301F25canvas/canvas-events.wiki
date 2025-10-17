@@ -1,6 +1,7 @@
 # Attendance
+[Add your name by adding an x... and your name]: #
 
-- [ ] Ethan Kinch
+- [x] Ethan Kinch
 - [ ] Name
 - [ ] Name
 - [ ] Name
