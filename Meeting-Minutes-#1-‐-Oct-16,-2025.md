@@ -1,1 +1,5 @@
 # Attendance
+
+- [ ] Name
+- [ ]
+- [ ]
