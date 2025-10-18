@@ -2,7 +2,7 @@
 [Add your name by adding an x... and your name]: #
 
 - [x] Ethan Kinch
-- [ ] Name
+- [x] Emily Lan
 - [ ] Name
 - [ ] Name
 - [ ] Name
