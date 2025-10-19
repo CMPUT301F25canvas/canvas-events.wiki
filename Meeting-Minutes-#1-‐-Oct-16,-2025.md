@@ -3,7 +3,7 @@
 
 - [x] Ethan Kinch
 - [x] Emily Lan
-- [ ] Name
+- [x] Faraz Oghbaei
 - [ ] Name
 - [ ] Name
 - [ ] Name
