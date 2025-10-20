@@ -1,3 +1,3 @@
 
+![Section 1 (1)](https://github.com/user-attachments/assets/d74af245-b5da-4a98-b0fa-2a0393479c83)
 
-![Section 1](https://github.com/user-attachments/assets/6fe47bc0-4c5a-4bba-a2e6-6a971b6a6a27)
