@@ -219,10 +219,10 @@
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|-------------------|
-| Record lottery/invitation/registration/notification actions; simple query for review. | LotteryEngine, Invitation, RegistrationService, NotificationService |
-| Record lottery/invitation/registration/notification actions; simple query for review. | LotteryEngine, Invitation, RegistrationService, NotificationService |
-| Record lottery/invitation/registration/notification actions; simple query for review. | LotteryEngine, Invitation, RegistrationService, NotificationService |
-| Record lottery/invitation/registration/notification actions; simple query for review. | LotteryEngine, Invitation, RegistrationService, NotificationService |
+| Record lottery/invitation/registration/notification actions | LotteryEngine |
+| Simple query for review | Invitation |
+|  | RegistrationService |
+|  | NotificationService |
 
 ---
 
@@ -238,7 +238,8 @@
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|-------------------|
-| Create an event, edit an event, add details to an event. | Event, EventSettings |
+| Create an event, edit an event, add details to an event. | Event |
+| Create an event, edit an event, add details to an event. | EventSettings |
 
 ---
 
@@ -246,7 +247,8 @@
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|-------------------|
-| Gathers information required from the user. | Entrant, EventWaitingList |
+| Gathers information required from the user. | Entrant |
+|  | EventWaitingList |
 
 ---
 
@@ -254,7 +256,8 @@
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|-------------------|
-| Displays the location of entrants registered for the current event. | Entrant, Event |
+| Displays the location of entrants registered for the current event. | Entrant |
+|  | Event |
 
 ---
 
@@ -262,7 +265,8 @@
 
 | **Responsibilities** | **Collaborators** |
 |-----------------------|-------------------|
-| Contains information required to create an event. Could include things like date, registration date range, entrant limit. | Event, Collaborators |
+| Contains information required to create an event. Could include things like date, registration date range, entrant limit | Event |
+|  | Collaborators |
 
 
 
