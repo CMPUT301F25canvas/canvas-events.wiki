@@ -19,6 +19,9 @@
 ## View and Notify Entrants (Organizer)
 ![Image](https://github.com/user-attachments/assets/c524526d-3a34-4e86-8348-1be4d49ce570)
 
-# Admin
+# Administrator
+## Administrator Activities
+![Image](https://github.com/user-attachments/assets/14aeda94-e2c2-43a4-b117-ab9634fe7bdd)
+
 
 
