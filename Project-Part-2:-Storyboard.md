@@ -1,4 +1,6 @@
 # Event
+## Entrant Waitlist Addition
+
 
 # Organizer
 ## Organizer Event Creation
