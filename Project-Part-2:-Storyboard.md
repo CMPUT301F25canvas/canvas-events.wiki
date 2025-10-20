@@ -16,8 +16,8 @@
 # Organizer
 ## Organizer Event Creation
 ![Section 1 (1)](https://github.com/user-attachments/assets/d74af245-b5da-4a98-b0fa-2a0393479c83)
-## Organizer View and Notify Entrants
-![image](https://github.com/user-attachments/assets/c524526d-3a34-4e86-8348-1be4d49ce570)
+## View and Notify Entrants (Organizer)
+![Image](https://github.com/user-attachments/assets/c524526d-3a34-4e86-8348-1be4d49ce570)
 
 # Admin
 
