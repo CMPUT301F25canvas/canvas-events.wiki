@@ -1,1 +1,3 @@
-<img width="512" height="429" alt="Section 1 (1)" src="https://github.com/user-attachments/assets/8a6a153a-3ad3-4028-ba86-94d807654e29" />
+
+
+![Section 1](https://github.com/user-attachments/assets/6fe47bc0-4c5a-4bba-a2e6-6a971b6a6a27)
