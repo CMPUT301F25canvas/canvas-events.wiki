@@ -11,11 +11,11 @@ Welcome to the Lottery Event System wiki!
 | oghbaei | FarazOghbaei-ML |
 
 # Meeting Minutes
-[Meeting 1 - Oct 7, 2025]()
-[Meeting 2 - Oct 12, 2025]()
-[Meeting 3 - Oct 14, 2025]()
-[Meeting 4 - Oct 16, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%231-%E2%80%90-Oct-16,-2025)
+- [Meeting 1 - Oct 7, 2025]()
+- [Meeting 2 - Oct 12, 2025]()
+- [Meeting 3 - Oct 14, 2025]()
+- [Meeting 4 - Oct 16, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%231-%E2%80%90-Oct-16,-2025)
 
-<h1> Project Part 2
+# Project Part 2
 
 [CRC Cards](https://github.com/CMPUT301F25canvas/canvas-events/wiki/CRC-Cards)
