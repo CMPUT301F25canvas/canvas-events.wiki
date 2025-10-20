@@ -1,6 +1,6 @@
 Welcome to the Lottery Event System wiki!
 
-<h1> Members:
+# Members: 
 | **CCID** | **GitHub Username** |
 |----------|---------------------|
 | ciquinto | clanceiq |
@@ -10,7 +10,7 @@ Welcome to the Lottery Event System wiki!
 | epkinch | epkinch |
 | oghbaei | FarazOghbaei-ML |
 
-<h1> Meeting Minutes
+# Meeting Minutes
 [Meeting 1 - Oct 7, 2025]()
 [Meeting 2 - Oct 12, 2025]()
 [Meeting 3 - Oct 14, 2025]()
