@@ -19,3 +19,4 @@ Welcome to the Lottery Event System wiki!
 # Project Part 2
 
 [CRC Cards](https://github.com/CMPUT301F25canvas/canvas-events/wiki/CRC-Cards)
+[Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Storyboard)
