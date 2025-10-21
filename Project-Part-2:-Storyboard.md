@@ -11,11 +11,22 @@
 ![Frame 18](https://github.com/user-attachments/assets/9b184f14-aeb7-4e73-abba-703d19d9bcf1)
 ## Delete Entrant Profile
 ![Frame 19](https://github.com/user-attachments/assets/e9fb058f-ca3a-44ed-a8f2-b19929f32e11)
+## QR Code to Event Page US 01.06.01
+![QR to Event_ US 01 06 01](https://github.com/user-attachments/assets/feef7eb9-a5f9-409f-b531-80eeb4b13c08)
 
 
 # Organizer
 ## Organizer Event Creation
 ![Section 1 (1)](https://github.com/user-attachments/assets/d74af245-b5da-4a98-b0fa-2a0393479c83)
+- covers 02.05.02 as well
+
+## Edit Event Poster: US 02.04.02
+![Edit Event Poster_ US 02 04 02](https://github.com/user-attachments/assets/34f5a5d6-cbad-4efd-8488-0ea3cb07e378)
+## Replacing Applicants and Applicant Notifications: US 02.05.01, US 02.05.03
+![Replacing Applicants US 02 05 01, 02 05 03](https://github.com/user-attachments/assets/53c13ffe-ff92-45d6-8a35-874e294fd940)
+
+
+
 ## View and Notify Entrants (Organizer)
 ![Image](https://github.com/user-attachments/assets/c524526d-3a34-4e86-8348-1be4d49ce570)
 
