@@ -14,7 +14,7 @@
 ## QR Code to Event Page US 01.06.01
 ![QR to Event_ US 01 06 01](https://github.com/user-attachments/assets/feef7eb9-a5f9-409f-b531-80eeb4b13c08)
 ## Entrant Notifications & Invitation Flow
-<img width="1930" height="1000" alt="Entrant Notifications   Invitation Flow" src="https://github.com/user-attachments/assets/6d015768-6dd4-4c86-98bd-cec3245b5e26" />
+<img width="1930" height="817" alt="Entrant Notifications   Invitation Flow" src="https://github.com/user-attachments/assets/6d015768-6dd4-4c86-98bd-cec3245b5e26" />
 
 
 
