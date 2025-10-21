@@ -16,6 +16,7 @@
 
 ## Guest Profile US 01.07.01
 ![Device ID Profile US 01 07 01](https://github.com/user-attachments/assets/817d5bc7-214a-4102-8b39-e26d62f91e31)
+## Entrant Notifications & Invitation Flow
 <img width="1930" height="817" alt="Entrant Notifications   Invitation Flow" src="https://github.com/user-attachments/assets/6d015768-6dd4-4c86-98bd-cec3245b5e26" />
 
 
