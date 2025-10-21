@@ -13,6 +13,11 @@
 ![Frame 19](https://github.com/user-attachments/assets/e9fb058f-ca3a-44ed-a8f2-b19929f32e11)
 ## QR Code to Event Page US 01.06.01
 ![QR to Event_ US 01 06 01](https://github.com/user-attachments/assets/feef7eb9-a5f9-409f-b531-80eeb4b13c08)
+## Entrant Notifications & Invitation Flow
+<img width="1930" height="1144" alt="Entrant Notifications   Invitation Flow" src="https://github.com/user-attachments/assets/6d015768-6dd4-4c86-98bd-cec3245b5e26" />
+
+
+
 
 
 # Organizer
@@ -33,6 +38,8 @@
 # Administrator
 ## Administrator Activities
 ![Image](https://github.com/user-attachments/assets/14aeda94-e2c2-43a4-b117-ab9634fe7bdd)
+
+
 
 
 
