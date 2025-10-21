@@ -1,14 +1,14 @@
 # Event
 ## Entrant Waitlist Addition
 ![Frame 14](https://github.com/user-attachments/assets/88737bfd-d61f-45d4-943e-56199c3645f7)
-## Entrant Sign-up/Providing Personal Information
-![Frame 20](https://github.com/user-attachments/assets/9c89a7f0-0d20-412e-ae6c-3632803e3c5f)
-## Event Filter
-![Frame 15](https://github.com/user-attachments/assets/be50b9b1-7aa5-49c8-acc8-d629a74c36dc)
-## Update Entrant Personal Information
-![Frame 16](https://github.com/user-attachments/assets/82e2ebaa-916d-4935-8f03-c466a1c8c6e8)
 ## Entrant Withdraw from Waitlist
 ![Frame 17](https://github.com/user-attachments/assets/b67b8c0f-ed0f-4106-a8d2-bea5f21f6547)
+## Event Filter
+![Frame 15](https://github.com/user-attachments/assets/be50b9b1-7aa5-49c8-acc8-d629a74c36dc)
+## Entrant Sign-up/Providing Personal Information
+![Frame 20](https://github.com/user-attachments/assets/9c89a7f0-0d20-412e-ae6c-3632803e3c5f)
+## Update Entrant Personal Information
+![Frame 16](https://github.com/user-attachments/assets/82e2ebaa-916d-4935-8f03-c466a1c8c6e8)
 ## Entrant Active and Past Lottery Draws
 ![Frame 18](https://github.com/user-attachments/assets/9b184f14-aeb7-4e73-abba-703d19d9bcf1)
 ## Delete Entrant Profile
