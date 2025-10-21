@@ -1,6 +1,8 @@
 # Event
 ## Entrant Waitlist Addition
 ![Frame 14](https://github.com/user-attachments/assets/88737bfd-d61f-45d4-943e-56199c3645f7)
+## Entrant Sign-up/Providing Personal Information
+![Frame 20](https://github.com/user-attachments/assets/9c89a7f0-0d20-412e-ae6c-3632803e3c5f)
 ## Event Filter
 ![Frame 15](https://github.com/user-attachments/assets/be50b9b1-7aa5-49c8-acc8-d629a74c36dc)
 ## Update Entrant Personal Information
