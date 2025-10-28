@@ -22,3 +22,6 @@ Welcome to the Lottery Event System wiki!
 2. [Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-2:-Storyboard)
 
 # Project Part 3
+Addressing feedback:
+cut down US
+Better US points
