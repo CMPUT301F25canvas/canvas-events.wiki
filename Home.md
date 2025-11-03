@@ -23,6 +23,7 @@ Welcome to the Lottery Event System wiki!
 
 # Project Part 3
 Addressing feedback:
+We added mockups of our pages instead of just using them in storyboards.
 cut down US
 Better US points
 mockups
