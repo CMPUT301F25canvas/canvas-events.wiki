@@ -1,3 +1,22 @@
+# Mockpups 
+
+<img width="390" height="844" alt="US 01 01 03" src="https://github.com/user-attachments/assets/6b68e39d-3476-4e33-8eda-47288a916753" />
+<img width="390" height="844" alt="Even Detail Page" src="https://github.com/user-attachments/assets/63cfef32-a0ac-41e1-bfd0-c73e0a3e504d"/>
+<img width="390" height="844" alt="US 01 01 04" src="https://github.com/user-attachments/assets/4b8ce99f-bf50-4fcc-a4ba-59410e76bd7b" />
+<img width="391" height="844" alt="Profile General Page" src="https://github.com/user-attachments/assets/aed3e4b5-7d25-4de4-97d8-41fd07aa8af0"/>
+<img width="391" height="844" alt="Personal Info Page" src="https://github.com/user-attachments/assets/beca216a-31ab-4ef7-bec4-7d6213134b7e"/>
+<img width="391" height="844" alt="US 01 02 02" src="https://github.com/user-attachments/assets/76493663-dbe8-4ebd-b4ed-d1ef083129c5" />
+<img width="390" height="844" alt="Active Events Page" src="https://github.com/user-attachments/assets/c0ef30cb-3682-4e32-9cac-6c0ddde2e9c2"/>
+
+
+<img width="390" height="844" alt="US 01 01 02" src="https://github.com/user-attachments/assets/13a36331-7018-40c5-952d-85f633ac3e85" />
+
+
+
+<img width="390" height="844" alt="US 01 02 03" src="https://github.com/user-attachments/assets/0f49c67e-b079-4ec5-b358-3cc77f2c55f2" />
+<img width="390" height="844" alt="US 01 02 04" src="https://github.com/user-attachments/assets/94a1b13b-60aa-467a-890a-c92a51b3c286" />
+
+
 # Updated Story Board
 
 ## Event
@@ -41,8 +60,6 @@
 ## Administrator
 ### Administrator Activities
 ![Image](https://github.com/user-attachments/assets/14aeda94-e2c2-43a4-b117-ab9634fe7bdd)
-
-# Mockpups 
 
 
 
