@@ -22,7 +22,7 @@ Welcome to the Lottery Event System wiki!
 2. [Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-2:-Storyboard)
 
 # Project Part 3
-1. [Updated Story Board] (https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Revised-Story-Board-&-Mockups)
+1. [Updated Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Revised-Story-Board-&-Mockups)
 Addressing feedback:
 We added mockups of our pages instead of just using them in storyboards.
 cut down US
