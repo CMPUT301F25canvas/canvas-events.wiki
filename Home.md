@@ -26,4 +26,5 @@ Welcome to the Lottery Event System wiki!
 
 2. [Addressing Feedback](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Addressing-Feedback)
 
-3. UML Diagram
+3. [UML Diagram](
+<img width="2802" height="1596" alt="CANVAS_PROJECT_UML drawio" src="https://github.com/user-attachments/assets/a78b77cb-a856-4a13-aa28-c49cc164062d" />)
