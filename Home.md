@@ -24,8 +24,6 @@ Welcome to the Lottery Event System wiki!
 # Project Part 3
 1. [Updated Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Revised-Story-Board-&-Mockups)
 
-2.Addressing feedback:
-We added mockups of our pages instead of just using them in storyboards.
-cut down US
-Better US points
-mockups
+2. [Addressing Feedback](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Addressing-Feedback)
+
+3. UML Diagram
