@@ -7,14 +7,24 @@
 <img width="391" height="844" alt="Personal Info Page" src="https://github.com/user-attachments/assets/beca216a-31ab-4ef7-bec4-7d6213134b7e"/>
 <img width="391" height="844" alt="US 01 02 02" src="https://github.com/user-attachments/assets/76493663-dbe8-4ebd-b4ed-d1ef083129c5" />
 <img width="390" height="844" alt="Active Events Page" src="https://github.com/user-attachments/assets/c0ef30cb-3682-4e32-9cac-6c0ddde2e9c2"/>
-
-
 <img width="390" height="844" alt="US 01 01 02" src="https://github.com/user-attachments/assets/13a36331-7018-40c5-952d-85f633ac3e85" />
-
-
-
 <img width="390" height="844" alt="US 01 02 03" src="https://github.com/user-attachments/assets/0f49c67e-b079-4ec5-b358-3cc77f2c55f2" />
 <img width="390" height="844" alt="US 01 02 04" src="https://github.com/user-attachments/assets/94a1b13b-60aa-467a-890a-c92a51b3c286" />
+
+<img width="1080" height="2400" alt="US 01 05 02 – Invitation Accepted" src="https://github.com/user-attachments/assets/ce855254-81d4-437e-a1db-826252435f48" />
+<img width="1080" height="2400" alt="US 01 05 02   US 01 05 03 – Invitation (Pending)" src="https://github.com/user-attachments/assets/d7bfaf73-2326-4f91-90c2-6cbfde6819b0" />
+<img width="1080" height="2400" alt="US 01 05 03 – Invitation Declined" src="https://github.com/user-attachments/assets/ff2f06c3-6ac9-4137-94d6-ec3e035208cd" />
+<img width="1080" height="2400" alt="US 01 06 02" src="https://github.com/user-attachments/assets/ffa5778b-e7fb-435d-9714-22ad6b931da7" />
+
+
+<img width="390" height="844" alt="My Event Page_ US 02 04 02, Based on US 02 01 01" src="https://github.com/user-attachments/assets/bc2e3ca0-417f-4b0d-abca-e53e5c44b901" />
+<img width="390" height="844" alt="Edit Poster Page_ US 02 04 02" src="https://github.com/user-attachments/assets/65a622ba-4402-4d0b-872a-766c80ecaad2" />
+<img width="390" height="844" alt="US 02 01 01 _ US 02 01 04 _ US 02 02 03 _ US 02 03 01 _ US 02 04 01" src="https://github.com/user-attachments/a
+<img width="390" height="844" alt="US 02 02 02" src="https://github.com/user-attachments/assets/d4da1087-cd0a-4735-9ac4-d09d5657b63f" />
+ssets/64d28ba1-65dd-4414-8347-63397abf47e1" />
+
+
+<img width="390" height="844" alt="Administrator Home" src="https://github.com/user-attachments/assets/f3bed54f-767e-4db2-8db7-b99040604a81" />
 
 
 # Updated Story Board
