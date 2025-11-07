@@ -6,7 +6,7 @@ I started evaluating part 2 but it is not completely marked yet.  I do have some
  - We removed the Sign up/Log in screen and replaced it with the profile page. Users can add their name, email, and address to this page.
 
 > Your US 01.07.01 screens indicate that a user has to have a profile before anything else. That's not correct. They should be able to browse the app.
--  - We removed the Sign up/Log in screen and replaced it with the profile page. Users can add their name, email, and address to this page.
+- We removed the Sign up/Log in screen and replaced it with the profile page. Users can add their name, email, and address to this page.
 
 > US 01.06.01 should show a QR code scanning option that allows users to scan existing QR codes (say on event posters). Add US 01.06.02 is not labeled. It's kind of present but unlabeled.
 - We have a button on our Home page that will eventually open a QR code scanner. This is not yet implemented
