@@ -1,3 +1,9 @@
+# Addressing Feedback
+For Project Part 3, we modified some of our submission points according to the feedback of our TA. These are the things we modified specifically:
+- We added mockups of our pages instead of just using them in storyboards.
+- Cut down User Stories (no longer doing notifications for this submission)
+- Re-considered some User Story points
+- Added Mockups
 ### Feedback from Oct 26, 2025
 Hi team, 
 I started evaluating part 2 but it is not completely marked yet.  I do have some suggestions to help you improve your UI.
