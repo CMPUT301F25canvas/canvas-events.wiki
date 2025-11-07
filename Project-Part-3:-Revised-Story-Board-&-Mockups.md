@@ -1,4 +1,4 @@
-# Mockpups 
+# Mockups 
 
 <img width="390" height="844" alt="US 01 01 03" src="https://github.com/user-attachments/assets/6b68e39d-3476-4e33-8eda-47288a916753" />
 <img width="390" height="844" alt="Even Detail Page" src="https://github.com/user-attachments/assets/63cfef32-a0ac-41e1-bfd0-c73e0a3e504d"/>
@@ -25,6 +25,14 @@ ssets/64d28ba1-65dd-4414-8347-63397abf47e1" />
 
 
 <img width="390" height="844" alt="Administrator Home" src="https://github.com/user-attachments/assets/f3bed54f-767e-4db2-8db7-b99040604a81" />
+
+<img width="242" height="534" alt="Organizer Event List" src="https://github.com/user-attachments/assets/feadee21-538d-4fcb-9cab-d5e52e1cc42b" />
+<img width="249" height="534" alt="Specific Event Page (Organizer)" src="https://github.com/user-attachments/assets/041f9a50-e39b-44e9-aff7-377a0248479b" />
+<img width="243" height="535" alt="Chosen Entrants List" src="https://github.com/user-attachments/assets/341b900f-4aea-47e0-9199-8c8c035dc123" />
+<img width="242" height="535" alt="Canceled Entrants List" src="https://github.com/user-attachments/assets/f9221fe6-a987-4a1d-81f9-d3f3d990dd4f" />
+<img width="245" height="535" alt="Cancel Entrants" src="https://github.com/user-attachments/assets/ef79be3e-577d-4c35-aa68-85e0d44cbda3" />
+<img width="244" height="534" alt="Enrolled Entrants" src="https://github.com/user-attachments/assets/783131aa-c259-45fa-b2a9-8d231cb30345" />
+<img width="244" height="535" alt="Export CSV" src="https://github.com/user-attachments/assets/ca27756d-eeed-415b-96f5-69fa24384a01" />
 
 
 # Updated Story Board
