@@ -73,7 +73,7 @@ ssets/64d28ba1-65dd-4414-8347-63397abf47e1" />
 
 
 ### View and Notify Entrants (Organizer)
-![Image](https://github.com/user-attachments/assets/c524526d-3a34-4e86-8348-1be4d49ce570)
+![Revised User Stories](https://github.com/user-attachments/assets/31d3d191-af34-4b73-9c52-e577c6a8d476)
 
 ## Administrator
 ### Administrator Activities
