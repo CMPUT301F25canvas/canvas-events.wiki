@@ -28,7 +28,13 @@
 - Merge the entire project together
 - Discuss what the plan is for reading week
 
-### Individual Goals
+### Sprint Planning (Nov 4 to Nov 7)
 **Lance**  
 - Blocker: types of categories so that I can include that in my event creation form
 - Look at how to implement the QR code functionality
+- Connect Event Creation form to firebase
+    - Save Event object to Firebase - follow the database structure
+- Connect Organizer Event List to firebase
+    - Retrieve events from events collection who have the same organizerID as the current user.
+- Connect Organizer section to MainActivity
+- Develop test cases for Event, EventRepository, QRCodeGenerator, OrganizerEventCreationFragment, OrganizerEventListFragment
