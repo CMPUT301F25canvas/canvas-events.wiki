@@ -29,7 +29,7 @@
     - Administrator event lists (US 03,04.01)
     - Administrator profile list (US 03.05.01)
     - Popups to display additional data and delete option (US 03.01.01, US 03.02.01, US 03.03.01, US 03.07.01)
-- ** Gui UI Screens/User Stories:**
+- **Gui UI Screens/User Stories:**
     - Homepage (nav bar) (US 01.01.03, US 01.01.04)
     - Event detail page (for joining waiting list) (US 01.01.01, US 01.01.02)
     - Sign-up/log-in (US 01.02.01, US 01.02.02)
