@@ -18,6 +18,14 @@
 What user stories and tasks do we plan to do for the next week?
 
 ### Lance
+- Work on US 02.02.02 - organizer map
+    - How to use the Google Maps SDK
+    - How to save the location of entrants in the waiting list
+- Fix the Image poster upload
+    - How to store images on firebase
+- Fix the QR Code upload
+    - How to store the QR code on firebase
+    - How to retrieve event details after scanning the QR code
 
 ### Vijay
 
