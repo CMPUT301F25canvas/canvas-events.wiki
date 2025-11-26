@@ -37,3 +37,5 @@ What user stories and tasks do we plan to do for the next week?
 
 ### Ethan
 
+- Event criteria and event history
+
