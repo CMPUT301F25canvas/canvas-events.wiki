@@ -11,6 +11,10 @@
 
 
 ## Group Future Deliverables
+- Finish project
+- Finish UML
+- Document code
+- Add test cases
 
 
 ## Individual Sprint Planning (Nov 25 to Dec 1)
