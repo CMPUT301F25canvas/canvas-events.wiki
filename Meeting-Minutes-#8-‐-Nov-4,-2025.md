@@ -38,3 +38,9 @@
     - Retrieve events from events collection who have the same organizerID as the current user.
 - Connect Organizer section to MainActivity
 - Develop test cases for Event, EventRepository, QRCodeGenerator, OrganizerEventCreationFragment, OrganizerEventListFragment
+
+**Ethan**
+- US 01.02.04: delete profile
+- US 01.02.02: update info
+- US 01.02.01: provide info
+- Us 01.06.02: sign up
