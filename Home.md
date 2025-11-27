@@ -15,6 +15,11 @@ Welcome to the Lottery Event System wiki!
 - [Meeting 2 - Oct 12, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%232-%E2%80%90-Oct-12,-2025)
 - [Meeting 3 - Oct 14, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%233-%E2%80%90-Oct-14,-2025)
 - [Meeting 4 - Oct 16, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%234-%E2%80%90-Oct-16,-2025)
+- [Meeting 5 - Oct 20, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%235-%E2%80%90-Oct-20,-2025)
+- [Meeting 6 - Oct 21, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%236-%E2%80%90-Oct-21,-2025)
+- [Meeting 7 - Oct 28, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%237-%E2%80%90-Oct-28,-2025)
+- [Meeting 8 - Nov 4, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%238-%E2%80%90-Nov-4,-2025)
+- [Meeting 9 - Nov 18, 2025](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Meeting-Minutes-%239-%E2%80%90-Nov-18,-2025)
 
 # Project Part 2
 
