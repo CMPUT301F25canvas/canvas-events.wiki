@@ -28,3 +28,10 @@ What user stories and tasks do we plan to do for the next week?
 
 ### Ethan
 
+- Bugs: 
+ - Clicking on events in event history crashes app
+ - UI issues with event details
+
+- Enhancement
+ - Improve UI in created events
+
