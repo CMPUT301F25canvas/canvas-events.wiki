@@ -25,6 +25,7 @@ Welcome to the Lottery Event System wiki!
 
 1. [CRC Cards](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-2:-CRC-Cards)
 2. [Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-2:-Storyboard)
+3. [Mockups](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-2:-Mockups)
 
 # Project Part 3
 1. [Updated Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Revised-Story-Board-&-Mockups)
