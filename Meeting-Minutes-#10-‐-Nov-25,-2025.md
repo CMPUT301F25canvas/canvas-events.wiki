@@ -32,6 +32,6 @@ What user stories and tasks do we plan to do for the next week?
  - Clicking on events in event history crashes app
  - UI issues with event details
 
-- Enhancement
+- Enhancements:
  - Improve UI in created events
 
