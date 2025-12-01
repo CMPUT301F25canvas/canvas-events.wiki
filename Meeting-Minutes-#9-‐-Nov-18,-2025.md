@@ -28,6 +28,10 @@ What user stories and tasks do we plan to do for the next week?
     - How to retrieve event details after scanning the QR code
 
 ### Vijay
+- Work on setting up notifications. 
+- Storage of notifications in firestore. 
+- Sending of notifications to different entrants.
+- Setup Admin view of all notifications sent to Entrants
 
 ### Emily
 
