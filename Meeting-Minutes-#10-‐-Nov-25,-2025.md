@@ -3,7 +3,8 @@
 
 
 ## Progress from Last Week
-
+- Implemented notifications storage in firestore.
+- Sending notification when user joins waitlist implemented.
 
 ## Group Discussion
 
