@@ -37,6 +37,9 @@ What user stories and tasks do we plan to do for the next week?
 ### Emily
 
 ### Gui
+- Work on image storage and display
+- Added posters to event detail page
+- Worked on admin functionalities to delete posters
 
 ### Faraz
 
