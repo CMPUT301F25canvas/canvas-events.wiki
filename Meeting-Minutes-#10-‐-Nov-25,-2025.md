@@ -36,6 +36,9 @@ What user stories and tasks do we plan to do for the next week?
 ### Emily
 
 ### Gui
+- Modified the UI to improve user experience
+- Implemented Filter functionalities
+- Unified UI across home, notification and profile pages
 
 ### Faraz
 
