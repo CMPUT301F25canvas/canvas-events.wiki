@@ -36,4 +36,4 @@
 
 # Updated Story Board
 
-[Group 32.pdf](https://github.com/user-attachments/files/23851594/Group.32.pdf)
+![Group 32](https://github.com/user-attachments/assets/d4195129-5aa6-49c9-bcd9-5488fe9aacb9)
