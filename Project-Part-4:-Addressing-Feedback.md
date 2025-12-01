@@ -43,3 +43,7 @@ Feedback from our TA Hareem was compiled from in-person comments and the Project
 
 > "Sprint Planning/meeting notes: Not everyone added to the meeting notes what they have completed and what they plan to do."
 - The group spent time discussing plans for the week during the Lab meetings and our own scheduled meetings. This prevented people from working on the same user stories, which was an issue in earlier stages of the project.
+
+> "Comprehensive connectivity to the server but occasionally the UI does not update until the app refreshes."
+- The app was refactored to acomodate to auto updates to the UI
+
