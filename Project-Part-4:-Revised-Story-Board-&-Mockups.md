@@ -36,4 +36,4 @@
 
 # Updated Story Board
 
-<img width="5571" height="4552" alt="Group 32" src="https://github.com/user-attachments/assets/f8dbfec5-3dcf-4d83-bf30-3692d8bb59c1" />
+[Group 32.pdf](https://github.com/user-attachments/files/23851594/Group.32.pdf)
