@@ -30,12 +30,9 @@ Welcome to the Lottery Event System wiki!
 
 # Project Part 3
 1. [Updated Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Revised-Story-Board-&-Mockups)
-
 2. [Addressing Feedback](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-3:-Addressing-Feedback)
-
 3. [UML Diagram](https://github.com/user-attachments/assets/a78b77cb-a856-4a13-aa28-c49cc164062d)
 
 # Project Part 4
 1. [Addressing Feedback](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-4:-Addressing-Feedback)
-
 2. [Updated Story Board](https://github.com/CMPUT301F25canvas/canvas-events/wiki/Project-Part-4:-Revised-Story-Board-&-Mockups)
