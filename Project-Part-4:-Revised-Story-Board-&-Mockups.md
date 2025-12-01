@@ -36,4 +36,4 @@
 
 # Updated Story Board
 
-![Group 32](https://github.com/user-attachments/assets/d4195129-5aa6-49c9-bcd9-5488fe9aacb9)
+![Group 32 (1)](https://github.com/user-attachments/assets/20bdd59d-e127-4daa-ab01-00bd3f70b197)
