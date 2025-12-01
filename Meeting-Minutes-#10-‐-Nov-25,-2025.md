@@ -28,6 +28,9 @@ What user stories and tasks do we plan to do for the next week?
 - Test that the QR code scanning works (and fix it if it does not)
 
 ### Vijay
+- Complete implementation of notifications. 
+- Add notifications to send to selected/not-selected entrants from the draw.
+- Implement Administrator's view of all notifications sent to entrants.
 
 ### Emily
 
