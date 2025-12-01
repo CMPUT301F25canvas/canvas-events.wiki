@@ -5,7 +5,6 @@
 ## Progress from Last Week
 
 
-
 ## Group Discussion
 
 
@@ -21,6 +20,12 @@
 What user stories and tasks do we plan to do for the next week?
 
 ### Lance
+- Complete organizer map view
+- Modify entrant joining an event so that the application can ask for location permissions and save their current location if permitted
+- Change some of the UI so that it looks consistent with the rest of the app
+- Work on the addressing feedback section of the submission
+- Modify the event creation form to include event categories
+- Test that the QR code scanning works (and fix it if it does not)
 
 ### Vijay
 
