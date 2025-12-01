@@ -1,13 +1,16 @@
 ## Notes From Hareem
-
-
+- Test our set-up on the projector before the CMPUT 301 demo
+- Have a backup recording of our demo in-case it does not work for tomorrow.
 
 ## Progress from Last Week
 - Implemented notifications storage in firestore.
 - Sending notification when user joins waitlist implemented.
+- Implemented Organizer Map user story. Retrieved location from the device of the entrant if they join the waitlist.
 
 ## Group Discussion
-
+- We will meet on Thursday to discuss the remaining User Stories and to delegate who is in charge of which part of the submission.
+- We will review the app to look for any bugs in the code.
+- We want to get the project completed by Sunday evening. This gives us enough time to double check our app for mistakes, implement/fix test cases, and discuss what features to show in our demo.
 
 
 ## Group Future Deliverables
